@@ -1,0 +1,24 @@
+# ================= COMMON =================
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# ================= BACKEND (Spring Boot) =================
+backend/target/
+backend/*.log
+backend/.env
+backend/src/main/resources/application-local.properties
+
+# ================= FRONTEND (Flutter) =================
+frontend/.dart_tool/
+frontend/.pub/
+frontend/build/
+frontend/.flutter-plugins-dependencies
+
+# ================= DATABASE =================
+*.sql
+*.dump
+
+# ================= SECRETS =================
+.env
